@@ -34,38 +34,8 @@ script.on_configuration_changed(function(data)
 end)
 
 script.on_event(defines.events.on_script_trigger_effect, function(event)
-	ensure_storage_integrity()
 	if event.effect_id ~= "diesel-machine-placed" then
 		return
-	end
-
-	local engine = event.source_entity or event.target_entity
-	if not (engine and engine.valid) then
-		return
-	end
-
-	local filter_name = engine.name .. "-fluid-filter"
-	if not prototypes.entity[filter_name] then
-		return
-	end
-
-	local filter = engine.surface.create_entity({
-		name = filter_name,
-		position = engine.position,
-		direction = engine.direction,
-		force = engine.force,
-		create_build_effect_smoke = false,
-	})
-
-	if filter then
-		filter.destructible = false
-		filter.add_fluid_box_linked_connection(1, engine, 1)
-
-		local reg_id = script.register_on_object_destroyed(engine)
-		local unit_num = engine.unit_number
-
-		storage.diesel_filters[unit_num] = filter
-		storage.reg_to_unit[reg_id] = unit_num
 	end
 end)
 
