@@ -7,7 +7,10 @@ data:extend({
 		effects = {
 			{ type = "unlock-recipe", recipe = "diesel-fast-inserter" },
 			{ type = "unlock-recipe", recipe = "diesel-long-handed-inserter" },
-			{ type = "unlock-recipe", recipe = "diesel-extra-long-handed-inserter" },
+			{
+				type = "unlock-recipe",
+				recipe = "diesel-extra-long-handed-inserter",
+			},
 			{ type = "unlock-recipe", recipe = "diesel-cargo-bulk-inserter" },
 			{ type = "unlock-recipe", recipe = "diesel-assembling-machine" },
 			{ type = "unlock-recipe", recipe = "diesel-pump" },
@@ -89,9 +92,17 @@ if mods["space-age"] then
 			icon = "__diesel_machines__/graphics/diesel-asteroid-collector/diesel-asteroid-collector-tech.png",
 			icon_size = 256,
 			effects = {
-				{ type = "unlock-recipe", recipe = "diesel-asteroid-collector" },
+				{
+					type = "unlock-recipe",
+					recipe = "diesel-asteroid-collector",
+				},
 			},
-			prerequisites = { "diesel-automation", "space-platform", "space-diesel", "carbon-fiber" },
+			prerequisites = {
+				"diesel-automation",
+				"space-platform",
+				"space-diesel",
+				"carbon-fiber",
+			},
 			unit = {
 				count = 1000,
 				ingredients = {
@@ -110,9 +121,16 @@ if mods["space-age"] then
 			icon = "__diesel_machines__/graphics/diesel-agricultural-tower/diesel_agricultural_tower_technology.png",
 			icon_size = 256,
 			effects = {
-				{ type = "unlock-recipe", recipe = "diesel-agricultural-tower" },
+				{
+					type = "unlock-recipe",
+					recipe = "diesel-agricultural-tower",
+				},
 			},
-			prerequisites = { "diesel-automation", "agriculture", "agricultural-science-pack" },
+			prerequisites = {
+				"diesel-automation",
+				"agriculture",
+				"agricultural-science-pack",
+			},
 			unit = {
 				count = 1000,
 				ingredients = {
@@ -131,7 +149,10 @@ if mods["space-age"] then
 			icon = "__diesel_machines__/graphics/inserters/diesel_stack_cargo_inserter_technology.png",
 			icon_size = 512,
 			effects = {
-				{ type = "unlock-recipe", recipe = "diesel-cargo-stack-inserter" },
+				{
+					type = "unlock-recipe",
+					recipe = "diesel-cargo-stack-inserter",
+				},
 			},
 			prerequisites = {
 				"diesel-automation",

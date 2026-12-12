@@ -136,7 +136,10 @@ data:extend({
 				pipe_connections = {
 					--{ direction = defines.direction.north, position = { 0, 0 } },
 					--{ direction = defines.direction.south, position = { 0, 0 } },
-					{ direction = defines.direction.west, position = { -1, 0 } },
+					{
+						direction = defines.direction.west,
+						position = { -1, 0 },
+					},
 					{ direction = defines.direction.east, position = { 1, 0 } },
 				},
 				production_type = "input-output",

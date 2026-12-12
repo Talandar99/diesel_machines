@@ -53,7 +53,13 @@ data:extend({
 		fast_replaceable_group = "agricultural-tower",
 		max_health = 500,
 		module_slots = 2,
-		allowed_effects = { "consumption", "speed", "productivity", "pollution", "quality" },
+		allowed_effects = {
+			"consumption",
+			"speed",
+			"productivity",
+			"pollution",
+			"quality",
+		},
 		corpse = "diesel-agricultural-tower-remnants",
 		dying_explosion = "agricultural-tower-explosion",
 		open_sound = sounds.mech_large_open,
@@ -195,10 +201,19 @@ data:extend({
 				always_draw_covers = false,
 				volume = 100,
 				pipe_connections = {
-					{ direction = defines.direction.west, position = { -1, 0 } },
+					{
+						direction = defines.direction.west,
+						position = { -1, 0 },
+					},
 					{ direction = defines.direction.east, position = { 1, 0 } },
-					{ direction = defines.direction.north, position = { 0, -1 } },
-					{ direction = defines.direction.south, position = { 0, 1 } },
+					{
+						direction = defines.direction.north,
+						position = { 0, -1 },
+					},
+					{
+						direction = defines.direction.south,
+						position = { 0, 1 },
+					},
 				},
 				production_type = "input-output",
 			},
@@ -248,7 +263,10 @@ data:extend({
 			working_visualisations = {
 				{
 					always_draw = true,
-					fog_mask = { rect = { { -30, -30 }, { 30, -2.75 } }, falloff = 1 },
+					fog_mask = {
+						rect = { { -30, -30 }, { 30, -2.75 } },
+						falloff = 1,
+					},
 					animation = util.sprite_load(
 						"__diesel_machines__/graphics/diesel-agricultural-tower/agricultural-tower-base",
 						{
@@ -292,13 +310,23 @@ data:extend({
 				{
 					effect = "flicker",
 					fadeout = true,
-					light = { intensity = 1.0, size = 6, shift = { -0.45, -0.25 }, color = { r = 1, g = 1, b = 1 } },
+					light = {
+						intensity = 1.0,
+						size = 6,
+						shift = { -0.45, -0.25 },
+						color = { r = 1, g = 1, b = 1 },
+					},
 				},
 				{
 					apply_recipe_tint = "secondary",
 					effect = "flicker",
 					fadeout = true,
-					light = { intensity = 1.0, size = 16, shift = { -1.2, -0.5 }, color = { r = 1, g = 1, b = 1 } },
+					light = {
+						intensity = 1.0,
+						size = 16,
+						shift = { -1.2, -0.5 },
+						color = { r = 1, g = 1, b = 1 },
+					},
 				},
 			},
 			water_reflection = {

@@ -61,7 +61,13 @@ data:extend({
 			},
 		},
 		collision_box = { { -1.2, -1.2 }, { 1.2, 1.2 } },
-		collision_mask = { layers = { is_object = true, is_lower_object = true, transport_belt = true } },
+		collision_mask = {
+			layers = {
+				is_object = true,
+				is_lower_object = true,
+				transport_belt = true,
+			},
+		},
 		tile_buildability_rules = {
 			{
 				area = { { -1.4, -0.4 }, { 1.4, 1.4 } },
@@ -123,7 +129,11 @@ data:extend({
 		close_sound = sounds.mech_small_close,
 		munch_sound = {
 			variations = sound_variations("__space-age__/sound/entity/asteroid-collector/asteroid-munch", 7, 0.8),
-			aggregation = { max_count = 2, remove = true, count_already_playing = true },
+			aggregation = {
+				max_count = 2,
+				remove = true,
+				count_already_playing = true,
+			},
 			advanced_volume_control = {
 				fades = {
 					fade_in = {
@@ -136,7 +146,11 @@ data:extend({
 		},
 		arm_extend_sound = {
 			variations = sound_variations("__space-age__/sound/entity/asteroid-collector/arm-extend", 5, 0.7),
-			aggregation = { max_count = 1, remove = true, count_already_playing = true },
+			aggregation = {
+				max_count = 1,
+				remove = true,
+				count_already_playing = true,
+			},
 			advanced_volume_control = {
 				fades = {
 					fade_in = {
@@ -149,7 +163,11 @@ data:extend({
 		},
 		arm_retract_sound = {
 			variations = sound_variations("__space-age__/sound/entity/asteroid-collector/arm-retract", 5, 0.7),
-			aggregation = { max_count = 1, remove = true, count_already_playing = true },
+			aggregation = {
+				max_count = 1,
+				remove = true,
+				count_already_playing = true,
+			},
 			advanced_volume_control = {
 				fades = {
 					fade_in = {
@@ -162,7 +180,11 @@ data:extend({
 		},
 		deposit_sound = {
 			variations = sound_variations("__space-age__/sound/entity/asteroid-collector/asteroid-deposit", 5, 0.5),
-			aggregation = { max_count = 2, remove = true, count_already_playing = true },
+			aggregation = {
+				max_count = 2,
+				remove = true,
+				count_already_playing = true,
+			},
 			advanced_volume_control = {
 				fades = {
 					fade_in = {
@@ -310,7 +332,10 @@ data:extend({
 				always_draw_covers = false,
 				volume = 50,
 				pipe_connections = {
-					{ direction = defines.direction.west, position = { -1, 0 } },
+					{
+						direction = defines.direction.west,
+						position = { -1, 0 },
+					},
 					{ direction = defines.direction.east, position = { 1, 0 } },
 				},
 				production_type = "input-output",

@@ -7,7 +7,8 @@ if mods["lignumis"] then
 	end
 end
 
-if mods["offshore_pump_require_power"] then
+local offshore_pump = data.raw["offshore-pump"]["offshore-pump"]
+if offshore_pump.energy_source.type ~= "void" then
 	require("prototypes.diesel-offshore-pump")
 end
 if mods["pelagos"] then

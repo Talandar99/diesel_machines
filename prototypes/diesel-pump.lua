@@ -10,7 +10,18 @@ data:extend({
 	{
 		type = "item",
 		name = "diesel-pump",
-		icon = "__diesel_machines__/graphics/diesel-pump/diesel-pump.png",
+		icons = {
+			{
+				icon = "__diesel_machines__/graphics/diesel-pump/diesel-pump.png",
+				icon_size = 64,
+			},
+			{
+				icon = "__diesel_engine__/graphics/diesel-engine-unit-icon.png",
+				icon_size = 64,
+				scale = 0.25,
+				shift = { 8, -8 },
+			},
+		},
 		subgroup = "energy-pipe-distribution",
 		order = "b[pipe]-c[pump]",
 		inventory_move_sound = item_sounds.fluid_inventory_move,
@@ -36,7 +47,11 @@ data:extend({
 		selection_box = { { -0.5, -1 }, { 0.5, 1 } },
 		icon_draw_specification = { scale = 0.5 },
 		working_sound = {
-			sound = { filename = "__base__/sound/pump.ogg", volume = 0.3, audible_distance_modifier = 0.5 },
+			sound = {
+				filename = "__base__/sound/pump.ogg",
+				volume = 0.3,
+				audible_distance_modifier = 0.5,
+			},
 			max_sounds_per_prototype = 2,
 		},
 		damaged_trigger_effect = hit_effects.entity(),
@@ -55,8 +70,16 @@ data:extend({
 			--pipe_picture = dieseldrillpipepictures(),
 			pipe_covers = pipecoverspictures(),
 			pipe_connections = {
-				{ direction = defines.direction.north, position = { 0, -0.5 }, flow_direction = "output" },
-				{ direction = defines.direction.south, position = { 0, 0.5 }, flow_direction = "input" },
+				{
+					direction = defines.direction.north,
+					position = { 0, -0.5 },
+					flow_direction = "output",
+				},
+				{
+					direction = defines.direction.south,
+					position = { 0, 0.5 },
+					flow_direction = "input",
+				},
 			},
 		},
 		diesel_fuel_fluid_filter = true,
@@ -71,8 +94,14 @@ data:extend({
 				always_draw_covers = true,
 				volume = 100,
 				pipe_connections = {
-					{ direction = defines.direction.west, position = { 0, 0.5 } },
-					{ direction = defines.direction.east, position = { 0, 0.5 } },
+					{
+						direction = defines.direction.west,
+						position = { 0, 0.5 },
+					},
+					{
+						direction = defines.direction.east,
+						position = { 0, 0.5 },
+					},
 				},
 				production_type = "input-output",
 			},

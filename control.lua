@@ -43,8 +43,15 @@ end
 local function on_configuration_changed()
 	ensure_storage_integrity()
 	migrate_existing_entities()
+	if not prototypes.entity["diesel-asteroid-collector"] then
+		return
+	end
 	for _, surface in pairs(game.surfaces) do
-		for _, collector in pairs(surface.find_entities_filtered({ name = "diesel-asteroid-collector" })) do
+		for _, collector in
+			pairs(surface.find_entities_filtered({
+				name = "diesel-asteroid-collector",
+			}))
+		do
 			register_collector(collector)
 		end
 	end
@@ -136,25 +143,22 @@ script.on_event(defines.events.on_player_rotated_entity, function(event)
 	end
 end)
 
-script.on_event(
-	{
-		defines.events.on_entity_died,
-		defines.events.on_player_mined_entity,
-		defines.events.on_robot_mined_entity,
-		defines.events.script_raised_destroy,
-	},
-	function(event)
-		ensure_storage_integrity()
-		local collector = event.entity
-		if not (collector and collector.valid and collector.name == "diesel-asteroid-collector") then
-			return
-		end
-		local data = storage.diesel_machines_diesel_collectors[collector.unit_number]
-		if data then
-			if data.engine and data.engine.valid then
-				data.engine.destroy()
-			end
-			storage.diesel_machines_diesel_collectors[collector.unit_number] = nil
-		end
+script.on_event({
+	defines.events.on_entity_died,
+	defines.events.on_player_mined_entity,
+	defines.events.on_robot_mined_entity,
+	defines.events.script_raised_destroy,
+}, function(event)
+	ensure_storage_integrity()
+	local collector = event.entity
+	if not (collector and collector.valid and collector.name == "diesel-asteroid-collector") then
+		return
 	end
-)
+	local data = storage.diesel_machines_diesel_collectors[collector.unit_number]
+	if data then
+		if data.engine and data.engine.valid then
+			data.engine.destroy()
+		end
+		storage.diesel_machines_diesel_collectors[collector.unit_number] = nil
+	end
+end)

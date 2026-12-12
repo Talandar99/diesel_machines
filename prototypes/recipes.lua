@@ -10,7 +10,9 @@ data.extend({
 			{ type = "item", name = "steel-gear-wheel", amount = 1 },
 			{ type = "item", name = "burner-inserter", amount = 1 },
 		},
-		results = { { type = "item", name = "diesel-fast-inserter", amount = 1 } },
+		results = {
+			{ type = "item", name = "diesel-fast-inserter", amount = 1 },
+		},
 	},
 	{
 
@@ -23,7 +25,9 @@ data.extend({
 			{ type = "item", name = "steel-gear-wheel", amount = 1 },
 			{ type = "item", name = "burner-inserter", amount = 1 },
 		},
-		results = { { type = "item", name = "diesel-long-handed-inserter", amount = 1 } },
+		results = {
+			{ type = "item", name = "diesel-long-handed-inserter", amount = 1 },
+		},
 	},
 	{
 
@@ -36,7 +40,13 @@ data.extend({
 			{ type = "item", name = "steel-gear-wheel", amount = 2 },
 			{ type = "item", name = "burner-inserter", amount = 1 },
 		},
-		results = { { type = "item", name = "diesel-extra-long-handed-inserter", amount = 1 } },
+		results = {
+			{
+				type = "item",
+				name = "diesel-extra-long-handed-inserter",
+				amount = 1,
+			},
+		},
 	},
 	{
 
@@ -50,7 +60,9 @@ data.extend({
 			{ type = "item", name = "steel-gear-wheel", amount = 3 },
 			{ type = "item", name = "steel-plate", amount = 5 },
 		},
-		results = { { type = "item", name = "diesel-cargo-bulk-inserter", amount = 1 } },
+		results = {
+			{ type = "item", name = "diesel-cargo-bulk-inserter", amount = 1 },
+		},
 	},
 	{
 		type = "recipe",
@@ -63,7 +75,9 @@ data.extend({
 			{ type = "item", name = "iron-gear-wheel", amount = 10 },
 			{ type = "item", name = "diesel-engine-unit", amount = 5 },
 		},
-		results = { { type = "item", name = "diesel-assembling-machine", amount = 1 } },
+		results = {
+			{ type = "item", name = "diesel-assembling-machine", amount = 1 },
+		},
 	},
 	{
 		type = "recipe",
@@ -107,7 +121,9 @@ data.extend({
 			{ type = "item", name = "diesel-engine-unit", amount = 100 },
 			{ type = "fluid", name = "lubricant", amount = 100 },
 		},
-		results = { { type = "item", name = "portable-diesel-generator", amount = 1 } },
+		results = {
+			{ type = "item", name = "portable-diesel-generator", amount = 1 },
+		},
 		enabled = false,
 		--auto_recycle = false,
 	},
@@ -133,7 +149,13 @@ if mods["space-age"] then
 				},
 			},
 			energy_required = 10,
-			results = { { type = "item", name = "diesel-asteroid-collector", amount = 1 } },
+			results = {
+				{
+					type = "item",
+					name = "diesel-asteroid-collector",
+					amount = 1,
+				},
+			},
 		},
 		{
 
@@ -146,7 +168,11 @@ if mods["space-age"] then
 				{ type = "item", name = "steel-gear-wheel", amount = 3 },
 				{ type = "item", name = "carbon-fiber", amount = 5 },
 				{ type = "item", name = "jelly", amount = 10 },
-				{ type = "item", name = "diesel-cargo-bulk-inserter", amount = 1 },
+				{
+					type = "item",
+					name = "diesel-cargo-bulk-inserter",
+					amount = 1,
+				},
 				{ type = "item", name = "stack-inserter", amount = 1 },
 				{ type = "fluid", name = "lubricant", amount = 10 },
 			},
@@ -157,7 +183,13 @@ if mods["space-age"] then
 					max = 2000,
 				},
 			},
-			results = { { type = "item", name = "diesel-cargo-stack-inserter", amount = 1 } },
+			results = {
+				{
+					type = "item",
+					name = "diesel-cargo-stack-inserter",
+					amount = 1,
+				},
+			},
 		},
 		{
 
@@ -178,7 +210,13 @@ if mods["space-age"] then
 					max = 2000,
 				},
 			},
-			results = { { type = "item", name = "diesel-agricultural-tower", amount = 1 } },
+			results = {
+				{
+					type = "item",
+					name = "diesel-agricultural-tower",
+					amount = 1,
+				},
+			},
 		},
 	})
 end

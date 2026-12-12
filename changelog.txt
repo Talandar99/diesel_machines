@@ -1,4 +1,11 @@
 ---------------------------------------------------------------------------------------------------
+Version: 1.3.0
+Date: 2026-12-12
+  Changes:
+    - moved energy pipe pictures into machine graphics
+    - added diesel offshore pump for powered offshore pumps
+    - added diesel engine badges to pump icons
+---------------------------------------------------------------------------------------------------
 Version: 1.2.1
 Date: 2026-12-11
   Changes:
