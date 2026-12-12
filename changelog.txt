@@ -2,8 +2,9 @@
 Version: 1.3.0
 Date: 2026-12-12
   Changes:
-    - moved energy pipe pictures into machine graphics
-    - added diesel offshore pump for powered offshore pumps
+    - added diesel offshore pump . They are only active if diesel machines mod
+      detect that some other mod added requirement to power vanilla pumps in
+      any way (Like K2 or AAI Industries)
     - added diesel engine icons to pump icons
 ---------------------------------------------------------------------------------------------------
 Version: 1.2.1
