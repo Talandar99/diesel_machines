@@ -133,7 +133,7 @@ if mods["space-age"] then
 		{
 			type = "recipe",
 			name = "diesel-asteroid-collector",
-			categories = { "advanced-crafting" },
+			categories = { "advanced-diesel-assembling" },
 			enabled = false,
 			ingredients = {
 				{ type = "item", name = "carbon-fiber", amount = 15 },
@@ -146,6 +146,11 @@ if mods["space-age"] then
 				{
 					property = "pressure",
 					max = 1,
+				},
+				{
+					property = "gravity",
+					min = 0,
+					max = 0,
 				},
 			},
 			energy_required = 10,

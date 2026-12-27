@@ -32,7 +32,6 @@ data:extend({
 		pick_sound = item_sounds.inserter_inventory_pickup,
 		drop_sound = item_sounds.inserter_inventory_move,
 		place_result = "diesel-fast-inserter",
-		--default_import_location = "pelagos",
 		weight = 20 * kg,
 		stack_size = 50,
 	},

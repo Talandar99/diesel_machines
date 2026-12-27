@@ -7,6 +7,7 @@ require("prototypes/diesel-pump")
 require("prototypes/portable-diesel-generator")
 if mods["space-age"] then
 	require("prototypes/diesel-asteroid-collector")
+	require("prototypes/diesel-thruster")
 end
 -- inserters
 --
@@ -23,3 +24,10 @@ end
 -- other
 require("prototypes/recipes")
 require("prototypes/technologies")
+
+data:extend({
+	{
+		type = "recipe-category",
+		name = "advanced-diesel-assembling",
+	},
+})

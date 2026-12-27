@@ -170,6 +170,36 @@ if mods["space-age"] then
 				time = 60,
 			},
 		},
+
+		{
+			type = "technology",
+			name = "diesel-thruster",
+			icon = "__diesel_machines__/graphics/thruster/diesel_thruster_tech.png",
+			icon_size = 256,
+			effects = {
+				{
+					type = "unlock-recipe",
+					recipe = "diesel-thruster",
+				},
+			},
+			prerequisites = {
+				"diesel-automation",
+				"space-platform",
+				"space-diesel",
+				"metallurgic-science-pack",
+			},
+			unit = {
+				count = 1000,
+				ingredients = {
+					{ "automation-science-pack", 1 },
+					{ "logistic-science-pack", 1 },
+					{ "chemical-science-pack", 1 },
+					{ "space-science-pack", 1 },
+					{ "metallurgic-science-pack", 1 },
+				},
+				time = 60,
+			},
+		},
 	})
 end
 
