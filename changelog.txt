@@ -2,9 +2,9 @@
 Version: 1.4.0
 Date: 2026-12-27
   Changes:
-    - added diesel thruster, a fuel-powered platform thruster burning space
-      diesel fuel with oxygen. Graphic is placeholder for now. It will be
-      replaced before Pelagos release 
+    - added diesel thruster, a fuel-powered thruster burning space diesel fuel
+      with oxygen. Graphic is placeholder for now. It will be replaced before
+      Pelagos release 
     - Diesel thruster similarly like diesel asteroid collector can only be
       crafted in space
     - diesel thruster and diesel asteroid collector can now only be crafted in
